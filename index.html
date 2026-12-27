@@ -15,6 +15,56 @@
     <link rel="canonical" href="https://hashmee75.github.io/royal-dreams/">
     <link rel="stylesheet" href="style.css">
 
+    <style>
+        .property-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+            margin: 15px 0;
+        }
+
+        .property-gallery img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        }
+
+        .smartcity-gallery img {
+            height: 145px;
+        }
+
+        .gallery-heading {
+            margin-top: 18px;
+            margin-bottom: 8px;
+            font-size: 17px;
+        }
+
+        .map-image {
+            width: 100%;
+            max-width: 850px;
+            height: auto;
+            display: block;
+            margin: 20px auto 10px;
+            border-radius: 10px;
+        }
+
+        .map-note {
+            max-width: 850px;
+            margin: 0 auto;
+            font-size: 14px;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        @media (max-width: 500px) {
+            .property-gallery img {
+                height: 125px;
+            }
+        }
+    </style>
+
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -183,6 +233,18 @@
                     <li>Transfer in Owner's Name</li>
                 </ul>
 
+                <h4 class="gallery-heading">Plot Pictures</h4>
+
+                <div class="property-gallery">
+                    <img src="images/jamal-town-1.webp"
+                         alt="7 Marla residential plot in Jamal Town"
+                         loading="lazy">
+
+                    <img src="images/jamal-town-2.webp"
+                         alt="Jamal Town plot view"
+                         loading="lazy">
+                </div>
+
                 <a href="https://maps.app.goo.gl/XsjT2hcVUAPSycWp7"
                    target="_blank" rel="noopener noreferrer" class="property-btn">
                     View Location
@@ -223,6 +285,28 @@
                     <li>Remaining Installments Payable by Buyer</li>
                 </ul>
 
+                <h4 class="gallery-heading">Lahore Smart City Facilities</h4>
+
+                <div class="property-gallery smartcity-gallery">
+
+                    <img src="images/development-smartcity-hrl-2865.webp"
+                         alt="Lahore Smart City community park"
+                         loading="lazy">
+
+                    <img src="images/dev--dphqxvsdn6bpsiaqywhywu.jpeg"
+                         alt="Lahore Smart City STEM school"
+                         loading="lazy">
+
+                    <img src="images/dev--riycd0mlrgfbfenewzzl2c.jpeg"
+                         alt="Lahore Smart City Special Children Academy"
+                         loading="lazy">
+
+                    <img src="images/222026437-400x300.jpeg"
+                         alt="Lahore Smart City main boulevard roundabout"
+                         loading="lazy">
+
+                </div>
+
                 <a href="https://wa.me/923218416513?text=I%20am%20interested%20in%20the%203.5%20Marla%20Lahore%20Smart%20City%20Harmony%20Park%20file."
                    target="_blank" rel="noopener noreferrer" class="gold-btn">
                     WhatsApp Inquiry
@@ -232,6 +316,32 @@
         </div>
 
     </div>
+
+</section>
+
+
+<!-- LAHORE SMART CITY MAP -->
+<section class="location-section">
+
+    <p class="section-tag">PROJECT MAP</p>
+
+    <h2>Lahore Smart City Map</h2>
+
+    <p class="section-description">
+        General Lahore Smart City map for location reference.
+    </p>
+
+    <img
+        class="map-image"
+        src="images/qvyHDEvlobMI0WnIIq2mx6AMo7QPrdbGLRBvbrHrRltTxFdYHhYbOtTJOzxzX--HMT7u7VRZpyXPKPHCp5ibnMSsQW2b9pLqHBvNTCLzPLBme4Yi88XDh2rEusteRkii3FgTvMCI8RDCGHg1OggThTD5wgJ4NMZRK32jJ6lG0TVBY5WkGATJniGRygjEveJw.jfif"
+        alt="General Lahore Smart City map"
+        loading="lazy">
+
+    <p class="map-note">
+        Note: This is a general project map for reference only.
+        It does not identify the exact location of the 3.5 Marla
+        Harmony Park plot file.
+    </p>
 
 </section>
 
