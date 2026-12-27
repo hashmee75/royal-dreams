@@ -708,3 +708,354 @@ footer {
     }
 
 }
+
+/* ROYAL DREAMS - PROFESSIONAL COMPACT DESIGN */
+
+body {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.main-header {
+    min-height: 75px;
+    padding: 10px 5%;
+    gap: 15px;
+}
+
+.brand-logo {
+    height: 48px;
+    max-width: 110px;
+}
+
+.brand-name h2 {
+    font-size: 22px;
+}
+
+.main-header nav {
+    gap: 17px;
+}
+
+.main-header nav a {
+    font-size: 13px;
+}
+
+.header-contact {
+    padding: 9px 18px;
+    font-size: 13px;
+}
+
+.hero {
+    min-height: 470px;
+    padding: 75px 8%;
+}
+
+.hero h1 {
+    font-size: 44px;
+    margin-bottom: 18px;
+}
+
+.hero-description {
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.hero-tag,
+.section-tag {
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.gold-btn,
+.outline-btn {
+    padding: 11px 22px;
+    font-size: 14px;
+}
+
+.about-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 65px 6%;
+    gap: 40px;
+}
+
+.about-content h2 {
+    font-size: 31px;
+    margin-bottom: 15px;
+}
+
+.about-highlight {
+    flex-basis: 250px;
+    min-height: 220px;
+}
+
+.highlight-symbol {
+    font-size: 50px;
+}
+
+.about-highlight h3 {
+    font-size: 23px;
+}
+
+.properties-section,
+.services-section,
+.inquiry-section,
+.location-section {
+    padding: 65px 6%;
+}
+
+.properties-section h2,
+.services-section h2,
+.contact-section h2,
+.inquiry-section h2,
+.location-section h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.property-listings {
+    max-width: 1050px;
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.property-card {
+    border-radius: 9px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
+
+.property-image {
+    height: 155px;
+    padding: 13px;
+}
+
+.property-details {
+    padding: 19px;
+}
+
+.property-details h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.property-details .property-price {
+    font-size: 21px;
+}
+
+.property-details ul {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.property-status,
+.property-size {
+    padding: 6px 9px;
+    font-size: 10px;
+}
+
+.property-gallery {
+    gap: 8px;
+}
+
+.property-gallery img {
+    height: 125px;
+}
+
+.smartcity-gallery img {
+    height: 115px;
+}
+
+.services-grid {
+    max-width: 1100px;
+    margin: 30px auto 0;
+    gap: 16px;
+}
+
+.service-card {
+    padding: 25px 16px;
+}
+
+.service-icon {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.service-card h3 {
+    font-size: 16px;
+}
+
+.service-card p {
+    font-size: 13px;
+}
+
+.inquiry-section h2 {
+    font-size: 30px;
+}
+
+#inquiryForm {
+    max-width: 560px;
+    padding: 25px;
+    gap: 13px;
+    margin-top: 25px;
+}
+
+#inquiryForm input,
+#inquiryForm select {
+    padding: 12px;
+    font-size: 14px;
+}
+
+.map-container {
+    max-width: 900px;
+    margin-top: 25px;
+}
+
+.map-container iframe {
+    height: 320px;
+}
+
+.map-image {
+    max-width: 700px;
+}
+
+.contact-section {
+    padding: 60px 6%;
+}
+
+.whatsapp-btn,
+.facebook-btn {
+    padding: 11px 20px;
+    font-size: 14px;
+}
+
+footer {
+    padding: 25px 15px;
+}
+
+.footer-brand h2 {
+    font-size: 23px;
+}
+
+/* TABLET */
+@media (max-width: 950px) {
+    .main-header {
+        gap: 12px;
+    }
+
+    .main-header nav {
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .main-header {
+        padding: 14px 12px;
+    }
+
+    .brand-logo {
+        height: 42px;
+    }
+
+    .brand-name h2 {
+        font-size: 20px;
+    }
+
+    .main-header nav {
+        gap: 10px;
+    }
+
+    .main-header nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .about-section {
+        padding: 45px 7%;
+    }
+
+    .about-content h2 {
+        font-size: 26px;
+    }
+
+    .about-highlight {
+        min-height: 190px;
+    }
+
+    .properties-section,
+    .services-section,
+    .inquiry-section,
+    .location-section {
+        padding: 45px 5%;
+    }
+
+    .properties-section h2,
+    .services-section h2,
+    .contact-section h2,
+    .inquiry-section h2,
+    .location-section h2 {
+        font-size: 26px;
+    }
+
+    .property-listings {
+        grid-template-columns: 1fr;
+        padding: 0;
+        gap: 20px;
+    }
+
+    .property-details {
+        padding: 16px;
+    }
+
+    .property-gallery img {
+        height: 115px;
+    }
+
+    .smartcity-gallery img {
+        height: 105px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .service-card {
+        padding: 20px 12px;
+    }
+
+    .contact-section {
+        padding: 45px 6%;
+    }
+
+    .map-container iframe {
+        height: 250px;
+    }
+
+    .hero-buttons,
+    .contact-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons a,
+    .contact-buttons a {
+        text-align: center;
+    }
+}
