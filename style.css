@@ -79,7 +79,6 @@ h1, h2, h3 {
     align-items: center;
     gap: 12px;
     flex-shrink: 0;
-    text-decoration: none;
 }
 
 .brand-logo {
@@ -87,7 +86,6 @@ h1, h2, h3 {
     width: auto;
     max-width: 110px;
     object-fit: contain;
-    display: block;
 }
 
 .brand-name h2 {
@@ -95,14 +93,12 @@ h1, h2, h3 {
     font-family: Georgia, serif;
     font-size: 22px;
     line-height: 1.2;
-    margin: 0;
 }
 
 .brand-name p {
     color: var(--white);
     font-size: 10px;
     letter-spacing: 3px;
-    margin: 3px 0 0;
 }
 
 .main-header nav {
@@ -729,20 +725,6 @@ footer .copyright {
     margin-top: 20px;
 }
 
-footer .logo-area {
-    display: flex;
-    width: fit-content;
-    max-width: 100%;
-    justify-content: center;
-    align-items: center;
-    margin: 0 auto 15px;
-}
-
-footer .brand-logo {
-    height: 48px;
-    width: auto;
-}
-
 /* TABLET RESPONSIVE */
 
 @media (max-width: 950px) {
@@ -952,12 +934,39 @@ footer .brand-logo {
         grid-template-columns: 1fr;
     }
 }
+/* ROYAL DREAMS LOGO */
 
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.brand-logo {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+}
+
+.brand-name h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.brand-name p {
+    margin: 3px 0 0;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
 /* ROYAL DREAMS BRAND ICONS */
 
 .about-brand-logo {
-    width: 45px;
-    height: 45px;
+    width: 75px;
+    height: 75px;
     object-fit: contain;
     display: block;
     margin: 0 auto 15px;
@@ -968,5 +977,9 @@ footer .brand-logo {
     height: 45px;
     object-fit: contain;
     display: block;
+    margin: 0 auto 15px;
+}
+footer .logo-area {
+    justify-content: center;
     margin: 0 auto 15px;
 }
