@@ -983,3 +983,165 @@ footer .logo-area {
     justify-content: center;
     margin: 0 auto 15px;
 }
+
+/* =================================
+   OUR COVERAGE AREAS - PREMIUM DESIGN
+================================= */
+
+.coverage-section {
+    width: 100%;
+    padding: 90px 5%;
+    background: #f7f9fc;
+    text-align: center;
+}
+
+.coverage-section .section-tag {
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #b58a45;
+    margin-bottom: 14px;
+}
+
+.coverage-section h2 {
+    font-size: clamp(34px, 4vw, 46px);
+    font-weight: 800;
+    color: #142b45;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.coverage-section .section-description {
+    max-width: 760px;
+    margin: 0 auto 50px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #657386;
+}
+
+/* THREE COLUMN LAYOUT */
+
+.coverage-grid {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+/* COVERAGE CARDS */
+
+.coverage-card {
+    background: #ffffff;
+    padding: 32px 26px;
+    border-radius: 16px;
+    border: 1px solid #e6eaf0;
+    border-top: 4px solid #b58a45;
+    box-shadow: 0 8px 28px rgba(20, 43, 69, 0.07);
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.coverage-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 16px 35px rgba(20, 43, 69, 0.13);
+}
+
+.coverage-card h3 {
+    font-size: 20px;
+    font-weight: 800;
+    color: #142b45;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e9edf2;
+    text-align: center;
+    line-height: 1.4;
+}
+
+.coverage-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.coverage-card li {
+    position: relative;
+    padding: 9px 0 9px 22px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #526174;
+    border-bottom: 1px solid #f0f2f5;
+}
+
+.coverage-card li:last-child {
+    border-bottom: none;
+}
+
+.coverage-card li::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    top: 17px;
+    width: 7px;
+    height: 7px;
+    background: #b58a45;
+    border-radius: 50%;
+}
+
+/* BOTTOM TEXT AND BUTTON */
+
+.coverage-note {
+    max-width: 750px;
+    margin: 40px auto 22px;
+    color: #657386;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.coverage-contact {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #142b45;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 7px;
+    transition: 0.3s ease;
+}
+
+.coverage-contact:hover {
+    background: #b58a45;
+    color: #ffffff;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+    .coverage-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .coverage-section {
+        padding: 65px 18px;
+    }
+
+    .coverage-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .coverage-card {
+        padding: 26px 22px;
+    }
+
+    .coverage-section h2 {
+        font-size: 32px;
+    }
+}
