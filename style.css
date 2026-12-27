@@ -1,4 +1,23 @@
 
+/* =========================================
+   ROYAL DREAMS PROPERTY SOLUTIONS
+   Complete Professional Stylesheet
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --navy: #071b3a;
+    --navy-light: #102b50;
+    --gold: #d4af37;
+    --gold-light: #f0ce62;
+    --white: #ffffff;
+    --light: #f2f5f9;
+    --text: #252525;
+    --muted: #687386;
+    --shadow: 0 8px 28px rgba(7,27,58,0.10);
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -7,52 +26,77 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 20px;
+    scroll-padding-top: 85px;
 }
 
 body {
-    font-family: 'Segoe UI', Arial, sans-serif;
-    color: #252525;
-    background: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    font-size: 15px;
     line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+section {
+    padding: 65px 6%;
+}
+
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.3;
 }
 
 /* HEADER */
 
 .main-header {
+    width: 100%;
+    min-height: 75px;
+    padding: 10px 5%;
+    background: var(--navy);
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    padding: 15px 5%;
-    background: #071b3a;
-    min-height: 95px;
-    gap: 20px;
+    justify-content: space-between;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.15);
 }
 
 .logo-area {
     display: flex;
     align-items: center;
     gap: 12px;
-    text-decoration: none;
     flex-shrink: 0;
 }
 
 .brand-logo {
-    height: 65px;
+    height: 48px;
     width: auto;
-    max-width: 130px;
+    max-width: 110px;
     object-fit: contain;
 }
 
 .brand-name h2 {
-    color: #d4af37;
+    color: var(--gold);
     font-family: Georgia, serif;
-    font-size: 27px;
+    font-size: 22px;
     line-height: 1.2;
 }
 
 .brand-name p {
-    color: white;
+    color: var(--white);
     font-size: 10px;
     letter-spacing: 3px;
 }
@@ -62,50 +106,53 @@ body {
     align-items: center;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 20px;
+    gap: 17px;
 }
 
 .main-header nav a {
-    color: white;
-    text-decoration: none;
-    font-size: 14px;
+    color: var(--white);
+    font-size: 13px;
     font-weight: 600;
     transition: 0.3s;
 }
 
 .main-header nav a:hover {
-    color: #d4af37;
+    color: var(--gold);
 }
 
 .header-contact {
-    background: #d4af37;
-    color: #071b3a;
-    padding: 11px 23px;
+    background: var(--gold);
+    color: var(--navy);
+    padding: 9px 18px;
     border-radius: 4px;
-    text-decoration: none;
-    font-weight: bold;
+    font-size: 13px;
+    font-weight: 700;
     white-space: nowrap;
     transition: 0.3s;
 }
 
 .header-contact:hover {
-    background: #f0ce62;
+    background: var(--gold-light);
     transform: translateY(-2px);
 }
 
-/* HERO */
+/* HERO SECTION */
 
 .hero {
-    min-height: 620px;
+    min-height: 470px;
     display: flex;
     align-items: center;
-    padding: 100px 10%;
+    padding: 75px 8%;
     background:
-        linear-gradient(rgba(4,18,40,0.78), rgba(4,18,40,0.78)),
+        linear-gradient(
+            90deg,
+            rgba(4,18,40,0.62),
+            rgba(4,18,40,0.48)
+        ),
         url("https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600");
     background-size: cover;
     background-position: center;
-    color: white;
+    color: var(--white);
 }
 
 .hero-content {
@@ -115,24 +162,24 @@ body {
 .hero-tag,
 .section-tag {
     color: #c39b32;
-    font-size: 13px;
-    font-weight: bold;
-    letter-spacing: 3px;
-    margin-bottom: 18px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
 }
 
 .hero h1 {
     font-family: Georgia, serif;
-    font-size: 55px;
+    font-size: 44px;
     line-height: 1.2;
-    margin-bottom: 25px;
+    margin-bottom: 18px;
 }
 
 .hero-description {
-    font-size: 17px;
+    font-size: 15px;
     color: #e0e0e0;
     max-width: 580px;
-    margin-bottom: 35px;
+    margin-bottom: 25px;
 }
 
 .hero-buttons {
@@ -144,137 +191,140 @@ body {
 .gold-btn,
 .outline-btn {
     display: inline-block;
-    padding: 14px 28px;
-    text-decoration: none;
-    font-weight: bold;
+    padding: 11px 22px;
+    font-size: 14px;
+    font-weight: 700;
     border-radius: 4px;
     transition: 0.3s;
 }
 
 .gold-btn {
-    background: #d4af37;
-    color: #071b3a;
+    background: var(--gold);
+    color: var(--navy);
 }
 
 .gold-btn:hover {
-    background: #f0ce62;
+    background: var(--gold-light);
     transform: translateY(-3px);
 }
 
 .outline-btn {
-    border: 1px solid #d4af37;
-    color: white;
+    border: 1px solid var(--gold);
+    color: var(--white);
 }
 
 .outline-btn:hover {
-    background: #d4af37;
-    color: #071b3a;
+    background: var(--gold);
+    color: var(--navy);
 }
 
-/* ABOUT */
+/* ABOUT SECTION */
 
 .about-section {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr;
     align-items: center;
-    justify-content: space-between;
-    gap: 60px;
-    padding: 100px 10%;
-}
-
-.about-content {
-    flex: 1;
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 65px 6%;
+    background: var(--white);
 }
 
 .about-content h2 {
-    color: #071b3a;
+    color: var(--navy);
     font-family: Georgia, serif;
-    font-size: 38px;
-    line-height: 1.3;
-    margin-bottom: 22px;
+    font-size: 31px;
+    margin-bottom: 15px;
 }
 
 .about-content > p:not(.section-tag) {
-    color: #666;
-    margin-bottom: 25px;
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 22px;
 }
 
 .text-link {
     color: #a78120;
-    text-decoration: none;
-    font-weight: bold;
+    font-size: 14px;
+    font-weight: 700;
 }
 
 .text-link:hover {
-    color: #071b3a;
+    color: var(--navy);
 }
 
 .about-highlight {
-    flex: 0 0 300px;
-    min-height: 270px;
-    background: #071b3a;
-    color: white;
+    min-height: 220px;
+    background: var(--navy);
+    color: var(--white);
+    padding: 30px 20px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    border-bottom: 5px solid #d4af37;
     text-align: center;
-    border-radius: 5px;
+    border-bottom: 5px solid var(--gold);
+    border-radius: 8px;
+    box-shadow: var(--shadow);
 }
 
 .highlight-symbol {
-    font-size: 65px;
-    color: #d4af37;
+    color: var(--gold);
+    font-size: 50px;
+    margin-bottom: 10px;
 }
 
 .about-highlight h3 {
     font-family: Georgia, serif;
-    font-size: 27px;
-    margin-top: 10px;
+    font-size: 23px;
 }
 
-/* PROPERTIES */
+.about-highlight p {
+    color: #d9e0eb;
+    font-size: 14px;
+}
+
+/* PROPERTIES SECTION */
 
 .properties-section {
-    background: #f2f5f9;
-    padding: 90px 8%;
+    background: var(--light);
     text-align: center;
 }
 
-.properties-section h2,
-.services-section h2,
-.contact-section h2,
-.inquiry-section h2,
-.location-section h2 {
+.properties-section > h2,
+.services-section > h2,
+.inquiry-section > h2,
+.location-section > h2,
+.contact-section > h2 {
     font-family: Georgia, serif;
-    font-size: 38px;
-    color: #071b3a;
-    margin-bottom: 15px;
+    color: var(--navy);
+    font-size: 32px;
+    margin-bottom: 12px;
 }
 
 .section-description {
-    color: #777;
+    color: var(--muted);
+    font-size: 14px;
     max-width: 650px;
-    margin: 0 auto 40px;
+    margin: 0 auto 28px;
 }
-
-/* PROPERTY LISTINGS */
 
 .property-listings {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 30px;
-    max-width: 1100px;
-    margin: 40px auto 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 1050px;
+    margin: 30px auto 0;
     text-align: left;
 }
 
 .property-card {
-    background: #fff;
-    border-radius: 12px;
+    background: var(--white);
+    border-radius: 9px;
     overflow: hidden;
-    box-shadow: 0 5px 25px rgba(0,0,0,0.10);
     border: 1px solid #eee;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
     transition: 0.3s;
 }
 
@@ -283,235 +333,347 @@ body {
     box-shadow: 0 12px 35px rgba(0,0,0,0.15);
 }
 
+/* PROPERTY IMAGE BANNERS */
+
 .property-image {
-    height: 190px;
-    background: linear-gradient(135deg, #243b35, #b99a58);
-    position: relative;
+    height: 155px;
+    padding: 13px;
     display: flex;
     align-items: flex-end;
     justify-content: space-between;
-    padding: 18px;
+    gap: 10px;
+    position: relative;
+    background-size: cover;
+    background-position: center;
 }
 
 .jamal-image {
-    background: linear-gradient(135deg, #243b35, #788b70);
+    background-image:
+        linear-gradient(0deg, rgba(0,0,0,0.70), rgba(0,0,0,0.05)),
+        url("images/jamal-town-1.webp");
 }
 
 .smartcity-image {
-    background: linear-gradient(135deg, #1d3450, #b99a58);
+    background-image:
+        linear-gradient(0deg, rgba(0,0,0,0.65), rgba(0,0,0,0.05)),
+        url("images/development-smartcity-hrl-2865.webp");
 }
 
-.property-status,
-.property-size {
-    background: #fff;
-    color: #243b35;
-    padding: 8px 12px;
-    border-radius: 4px;
-    font-size: 12px;
-    font-weight: bold;
+.property-status {
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 10px;
+    font-weight: 800;
+    padding: 6px 9px;
+    border-radius: 5px;
+    letter-spacing: 1px;
+    white-space: nowrap;
 }
+
+.property-size {
+    background: var(--navy);
+    color: var(--white);
+    font-size: 17px;
+    font-weight: 800;
+    padding: 7px 11px;
+    border: 1px solid var(--gold);
+    border-radius: 5px;
+    white-space: nowrap;
+}
+
+/* PROPERTY DETAILS */
 
 .property-details {
-    padding: 25px;
+    padding: 19px;
 }
 
 .property-details h3 {
-    color: #071b3a;
-    margin: 0 0 12px;
-}
-
-.property-details .property-price {
-    color: #b18b45;
-    font-size: 24px;
-    margin: 18px 0 8px;
+    color: var(--navy);
+    font-size: 18px;
+    margin-bottom: 8px;
 }
 
 .property-location {
-    color: #666;
-    font-size: 14px;
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.property-details .property-price {
+    color: #a98518;
+    font-size: 21px;
+    font-weight: 800;
+    margin: 15px 0 8px;
+}
+
+.property-details p:not(.property-location) {
+    font-size: 13px;
+    color: var(--muted);
 }
 
 .property-details ul {
-    padding-left: 20px;
-    line-height: 2;
-    color: #555;
-    margin-bottom: 22px;
+    list-style: none;
+    margin: 15px 0;
+}
+
+.property-details ul li {
+    color: var(--text);
+    font-size: 13px;
+    padding: 5px 0 5px 23px;
+    position: relative;
+}
+
+.property-details ul li::before {
+    content: "✓";
+    color: #16834a;
+    font-weight: 800;
+    position: absolute;
+    left: 0;
 }
 
 .property-btn,
 .property-details .gold-btn {
     display: block;
     text-align: center;
-    text-decoration: none;
-    margin-top: 12px;
+    margin: 10px 0 0;
 }
 
 .property-btn {
-    border: 1px solid #b18b45;
-    color: #9a7839;
-    padding: 12px;
+    background: var(--navy);
+    color: var(--white);
+    padding: 11px;
     border-radius: 5px;
     transition: 0.3s;
 }
 
 .property-btn:hover {
-    background: #b18b45;
-    color: white;
+    background: var(--navy-light);
 }
 
-/* SERVICES */
+/* PROPERTY GALLERY */
+
+.property-gallery {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.property-gallery img {
+    width: 100%;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.smartcity-gallery img {
+    height: 115px;
+}
+
+/* PROPERTY MAP PREVIEW */
+
+.property-map-preview {
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 6px;
+    padding: 10px;
+    background: #f2f5f9;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.property-map-preview img {
+    width: 100%;
+    height: 115px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+.property-map-link {
+    display: inline-block;
+    color: #a78120;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.map-image {
+    max-width: 700px;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+
+/* SERVICES SECTION */
 
 .services-section {
-    padding: 100px 8%;
     text-align: center;
+    background: var(--white);
 }
 
 .services-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 22px;
-    margin-top: 45px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    max-width: 1100px;
+    margin: 30px auto 0;
 }
 
 .service-card {
-    background: white;
-    padding: 35px 22px;
+    padding: 25px 16px;
+    background: var(--white);
     border: 1px solid #e9e9e9;
-    border-radius: 7px;
+    border-radius: 8px;
+    border-bottom: 3px solid var(--gold);
     transition: 0.3s;
 }
 
 .service-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 12px 30px rgba(0,0,0,0.09);
-    border-bottom: 4px solid #d4af37;
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
 }
 
 .service-icon {
-    display: block;
-    color: #c39b32;
-    font-size: 42px;
-    margin-bottom: 18px;
-}
-
-.service-card h3 {
-    color: #071b3a;
-    font-size: 19px;
+    display: inline-flex;
+    width: 50px;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: var(--navy);
+    color: var(--gold);
+    font-size: 32px;
     margin-bottom: 12px;
 }
 
-.service-card p {
-    color: #777;
-    font-size: 14px;
+.service-card h3 {
+    color: var(--navy);
+    font-size: 16px;
+    margin-bottom: 10px;
 }
 
-/* PROPERTY INQUIRY FORM */
+.service-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* INQUIRY FORM */
 
 .inquiry-section {
-    padding: 90px 10%;
+    background: var(--light);
     text-align: center;
-    background: #f2f5f9;
 }
 
-#inquiryForm {
-    max-width: 650px;
-    margin: 35px auto 0;
-    padding: 35px;
-    background: white;
+#inquiryForm,
+.inquiry-section form {
+    max-width: 560px;
+    margin: 25px auto 0;
+    padding: 25px;
+    background: var(--white);
     border-radius: 10px;
-    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    box-shadow: var(--shadow);
     display: flex;
     flex-direction: column;
-    gap: 18px;
+    gap: 13px;
+    text-align: left;
 }
 
 #inquiryForm input,
-#inquiryForm select {
+#inquiryForm select,
+.inquiry-section input,
+.inquiry-section select {
     width: 100%;
-    padding: 15px;
-    border: 1px solid #ddd;
+    padding: 12px;
+    border: 1px solid #dce1e8;
     border-radius: 5px;
-    font-size: 15px;
+    background: var(--white);
+    color: var(--text);
     outline: none;
-    font-family: inherit;
-    background: white;
+    font-size: 14px;
 }
 
 #inquiryForm input:focus,
-#inquiryForm select:focus {
-    border-color: #d4af37;
+#inquiryForm select:focus,
+.inquiry-section input:focus,
+.inquiry-section select:focus {
+    border-color: var(--gold);
     box-shadow: 0 0 0 3px rgba(212,175,55,0.12);
 }
 
-#inquiryForm button {
+#inquiryForm button,
+.inquiry-section form button {
+    width: 100%;
     border: none;
     cursor: pointer;
-    font-size: 16px;
+    font-size: 15px;
     font-family: inherit;
 }
 
-#inquiryForm button:hover {
-    background: #f0ce62;
-    transform: translateY(-2px);
+#inquiryForm button:hover,
+.inquiry-section form button:hover {
+    background: var(--gold-light);
 }
 
-/* LOCATION */
+/* LOCATION SECTION */
 
 .location-section {
-    padding: 90px 10%;
     text-align: center;
-    background: #f2f5f9;
+    background: var(--light);
 }
 
 .map-container {
-    max-width: 1100px;
-    margin: 40px auto 0;
+    max-width: 900px;
+    margin: 25px auto 0;
     overflow: hidden;
-    border-radius: 12px;
-    border: 4px solid #d4af37;
-    box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+    border-radius: 10px;
+    border: 3px solid var(--gold);
+    box-shadow: var(--shadow);
 }
 
 .map-container iframe {
     display: block;
     width: 100%;
-    height: 400px;
+    height: 320px;
     border: 0;
 }
 
-/* CONTACT */
+/* CONTACT SECTION */
 
 .contact-section {
-    background: #071b3a;
-    padding: 85px 10%;
+    background: var(--navy);
+    color: var(--white);
     text-align: center;
-    color: white;
+    padding: 60px 6%;
 }
 
-.contact-section h2 {
-    color: white;
+.contact-section > h2 {
+    color: var(--white);
 }
 
 .contact-section > p:not(.section-tag) {
-    color: #d0d5df;
-    margin-bottom: 30px;
+    color: #d5deeb;
+    font-size: 14px;
+    margin: 15px auto 25px;
 }
 
 .contact-buttons {
     display: flex;
     justify-content: center;
-    flex-wrap: wrap;
+    align-items: center;
     gap: 15px;
+    flex-wrap: wrap;
 }
 
 .whatsapp-btn,
 .facebook-btn {
     display: inline-block;
-    color: white;
-    text-decoration: none;
-    padding: 14px 25px;
+    color: var(--white);
+    padding: 11px 20px;
     border-radius: 5px;
-    font-weight: bold;
+    font-size: 14px;
+    font-weight: 700;
     transition: 0.3s;
 }
 
@@ -533,25 +695,32 @@ body {
 
 footer {
     background: #041329;
-    color: white;
+    color: var(--white);
     text-align: center;
-    padding: 35px 15px;
+    padding: 25px 15px;
 }
 
 .footer-brand h2 {
-    color: #d4af37;
+    color: var(--gold);
     font-family: Georgia, serif;
-    font-size: 26px;
+    font-size: 23px;
 }
 
 .footer-brand p {
+    color: var(--white);
     font-size: 10px;
     letter-spacing: 3px;
     margin-bottom: 15px;
 }
 
-.copyright {
-    color: #aab2c0;
+footer > p {
+    color: #d5deeb;
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+footer .copyright {
+    color: #9ba8ba;
     font-size: 12px;
     margin-top: 20px;
 }
@@ -565,390 +734,16 @@ footer {
         justify-content: center;
     }
 
-    .services-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .about-section {
-        padding: 70px 6%;
-    }
-
-}
-
-/* MOBILE RESPONSIVE */
-
-@media (max-width: 600px) {
-
-    .main-header {
-        flex-direction: column;
-        padding: 20px 12px;
-        gap: 15px;
-    }
-
-    .logo-area {
-        justify-content: center;
-    }
-
-    .brand-logo {
-        height: 55px;
-    }
-
-    .brand-name h2 {
-        font-size: 23px;
-    }
-
     .main-header nav {
-        justify-content: center;
         gap: 12px;
     }
 
-    .main-header nav a {
-        font-size: 13px;
-    }
-
-    .header-contact {
-        margin-top: 5px;
-    }
-
-    .hero {
-        min-height: 520px;
-        padding: 80px 7%;
-    }
-
-    .hero h1 {
-        font-size: 36px;
-    }
-
-    .hero-description {
-        font-size: 15px;
-    }
-
     .about-section {
-        flex-direction: column;
-        padding: 65px 7%;
-        gap: 35px;
-    }
-
-    .about-content h2 {
-        font-size: 30px;
-    }
-
-    .about-highlight {
-        width: 100%;
-        flex-basis: auto;
-    }
-
-    .properties-section,
-    .services-section,
-    .inquiry-section,
-    .location-section {
-        padding: 65px 7%;
-    }
-
-    .properties-section h2,
-    .services-section h2,
-    .contact-section h2,
-    .inquiry-section h2,
-    .location-section h2 {
-        font-size: 29px;
+        padding: 60px 6%;
     }
 
     .services-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .contact-section {
-        padding: 65px 7%;
-    }
-
-    .hero-buttons,
-    .contact-buttons {
-        flex-direction: column;
-    }
-
-    .hero-buttons a,
-    .contact-buttons a {
-        text-align: center;
-    }
-
-    #inquiryForm {
-        padding: 22px;
-    }
-
-    .map-container iframe {
-        height: 300px;
-    }
-
-    .property-listings {
-        grid-template-columns: 1fr;
-        padding: 0;
-    }
-
-}
-
-/* SMALL MOBILE SCREENS */
-
-@media (max-width: 380px) {
-
-    .brand-name h2 {
-        font-size: 20px;
-    }
-
-    .brand-name p {
-        font-size: 8px;
-        letter-spacing: 2px;
-    }
-
-    .hero h1 {
-        font-size: 31px;
-    }
-
-    .main-header nav {
-        gap: 9px;
-    }
-
-}
-
-/* ROYAL DREAMS - PROFESSIONAL COMPACT DESIGN */
-
-body {
-    font-size: 15px;
-    line-height: 1.6;
-}
-
-.main-header {
-    min-height: 75px;
-    padding: 10px 5%;
-    gap: 15px;
-}
-
-.brand-logo {
-    height: 48px;
-    max-width: 110px;
-}
-
-.brand-name h2 {
-    font-size: 22px;
-}
-
-.main-header nav {
-    gap: 17px;
-}
-
-.main-header nav a {
-    font-size: 13px;
-}
-
-.header-contact {
-    padding: 9px 18px;
-    font-size: 13px;
-}
-
-.hero {
-    min-height: 470px;
-    padding: 75px 8%;
-}
-
-.hero h1 {
-    font-size: 44px;
-    margin-bottom: 18px;
-}
-
-.hero-description {
-    font-size: 15px;
-    margin-bottom: 25px;
-}
-
-.hero-tag,
-.section-tag {
-    font-size: 11px;
-    letter-spacing: 2px;
-    margin-bottom: 12px;
-}
-
-.gold-btn,
-.outline-btn {
-    padding: 11px 22px;
-    font-size: 14px;
-}
-
-.about-section {
-    max-width: 1200px;
-    margin: auto;
-    padding: 65px 6%;
-    gap: 40px;
-}
-
-.about-content h2 {
-    font-size: 31px;
-    margin-bottom: 15px;
-}
-
-.about-highlight {
-    flex-basis: 250px;
-    min-height: 220px;
-}
-
-.highlight-symbol {
-    font-size: 50px;
-}
-
-.about-highlight h3 {
-    font-size: 23px;
-}
-
-.properties-section,
-.services-section,
-.inquiry-section,
-.location-section {
-    padding: 65px 6%;
-}
-
-.properties-section h2,
-.services-section h2,
-.contact-section h2,
-.inquiry-section h2,
-.location-section h2 {
-    font-size: 32px;
-    margin-bottom: 12px;
-}
-
-.section-description {
-    font-size: 14px;
-    margin-bottom: 28px;
-}
-
-.property-listings {
-    max-width: 1050px;
-    gap: 22px;
-    margin-top: 30px;
-}
-
-.property-card {
-    border-radius: 9px;
-    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
-}
-
-.property-image {
-    height: 155px;
-    padding: 13px;
-}
-
-.property-details {
-    padding: 19px;
-}
-
-.property-details h3 {
-    font-size: 18px;
-    margin-bottom: 8px;
-}
-
-.property-details .property-price {
-    font-size: 21px;
-}
-
-.property-details ul {
-    font-size: 13px;
-    line-height: 1.8;
-}
-
-.property-status,
-.property-size {
-    padding: 6px 9px;
-    font-size: 10px;
-}
-
-.property-gallery {
-    gap: 8px;
-}
-
-.property-gallery img {
-    height: 125px;
-}
-
-.smartcity-gallery img {
-    height: 115px;
-}
-
-.services-grid {
-    max-width: 1100px;
-    margin: 30px auto 0;
-    gap: 16px;
-}
-
-.service-card {
-    padding: 25px 16px;
-}
-
-.service-icon {
-    font-size: 32px;
-    margin-bottom: 12px;
-}
-
-.service-card h3 {
-    font-size: 16px;
-}
-
-.service-card p {
-    font-size: 13px;
-}
-
-.inquiry-section h2 {
-    font-size: 30px;
-}
-
-#inquiryForm {
-    max-width: 560px;
-    padding: 25px;
-    gap: 13px;
-    margin-top: 25px;
-}
-
-#inquiryForm input,
-#inquiryForm select {
-    padding: 12px;
-    font-size: 14px;
-}
-
-.map-container {
-    max-width: 900px;
-    margin-top: 25px;
-}
-
-.map-container iframe {
-    height: 320px;
-}
-
-.map-image {
-    max-width: 700px;
-}
-
-.contact-section {
-    padding: 60px 6%;
-}
-
-.whatsapp-btn,
-.facebook-btn {
-    padding: 11px 20px;
-    font-size: 14px;
-}
-
-footer {
-    padding: 25px 15px;
-}
-
-.footer-brand h2 {
-    font-size: 23px;
-}
-
-/* TABLET */
-@media (max-width: 950px) {
-    .main-header {
-        gap: 12px;
-    }
-
-    .main-header nav {
-        gap: 12px;
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .hero h1 {
@@ -956,10 +751,24 @@ footer {
     }
 }
 
-/* MOBILE */
+/* MOBILE RESPONSIVE */
+
 @media (max-width: 600px) {
+
+    html {
+        scroll-padding-top: 20px;
+    }
+
     .main-header {
+        position: relative;
+        flex-direction: column;
         padding: 14px 12px;
+        gap: 12px;
+    }
+
+    .logo-area {
+        width: 100%;
+        justify-content: center;
     }
 
     .brand-logo {
@@ -970,7 +779,14 @@ footer {
         font-size: 20px;
     }
 
+    .brand-name p {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
     .main-header nav {
+        width: 100%;
+        justify-content: center;
         gap: 10px;
     }
 
@@ -978,17 +794,44 @@ footer {
         font-size: 12px;
     }
 
+    .header-contact {
+        padding: 8px 16px;
+    }
+
     .hero {
         min-height: 400px;
         padding: 60px 7%;
+        background-position: center;
     }
 
     .hero h1 {
         font-size: 32px;
     }
 
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-buttons,
+    .contact-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons a,
+    .contact-buttons a {
+        text-align: center;
+        width: 100%;
+        max-width: 300px;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+
     .about-section {
+        grid-template-columns: 1fr;
         padding: 45px 7%;
+        gap: 25px;
     }
 
     .about-content h2 {
@@ -999,25 +842,22 @@ footer {
         min-height: 190px;
     }
 
-    .properties-section,
-    .services-section,
-    .inquiry-section,
-    .location-section {
-        padding: 45px 5%;
-    }
-
-    .properties-section h2,
-    .services-section h2,
-    .contact-section h2,
-    .inquiry-section h2,
-    .location-section h2 {
+    .properties-section > h2,
+    .services-section > h2,
+    .inquiry-section > h2,
+    .location-section > h2,
+    .contact-section > h2 {
         font-size: 26px;
     }
 
     .property-listings {
         grid-template-columns: 1fr;
-        padding: 0;
+        max-width: 480px;
         gap: 20px;
+    }
+
+    .property-image {
+        height: 155px;
     }
 
     .property-details {
@@ -1032,6 +872,16 @@ footer {
         height: 105px;
     }
 
+    .property-map-preview {
+        min-height: 230px;
+        padding: 6px;
+        gap: 5px;
+    }
+
+    .property-map-preview img {
+        height: 80px;
+    }
+
     .services-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 12px;
@@ -1041,21 +891,46 @@ footer {
         padding: 20px 12px;
     }
 
-    .contact-section {
-        padding: 45px 6%;
+    .inquiry-section form {
+        padding: 20px;
     }
 
     .map-container iframe {
         height: 250px;
     }
 
-    .hero-buttons,
-    .contact-buttons {
-        flex-direction: column;
+    .contact-section {
+        padding: 45px 6%;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .brand-name h2 {
+        font-size: 18px;
     }
 
-    .hero-buttons a,
-    .contact-buttons a {
-        text-align: center;
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .property-status {
+        font-size: 9px;
+        padding: 6px 7px;
+    }
+
+    .property-size {
+        font-size: 15px;
+        padding: 7px 9px;
+    }
+
+    .main-header nav {
+        gap: 8px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
     }
 }

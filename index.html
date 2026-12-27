@@ -16,34 +16,276 @@
     <link rel="stylesheet" href="style.css">
 
     <style>
+        /* PROPERTY LISTING DESIGN */
+
+        .property-listings {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+            align-items: stretch;
+        }
+
+        .property-card {
+            background: #ffffff;
+            border: 1px solid #e2e6ee;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 5px 22px rgba(15, 35, 65, 0.08);
+            min-width: 0;
+        }
+
+        .property-card .property-details {
+            padding: 18px !important;
+        }
+
+        .property-visual-row {
+            display: grid;
+            grid-template-columns: minmax(0, 2fr) minmax(125px, 0.85fr);
+            gap: 10px;
+            padding: 12px 12px 0;
+        }
+
+        .property-main-image {
+            position: relative;
+            height: 205px;
+            overflow: hidden;
+            border-radius: 9px;
+            background: #e9edf2;
+        }
+
+        .property-main-image img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        .property-status {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: #168447;
+            color: #ffffff;
+            padding: 8px 13px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 0.6px;
+        }
+
+        .property-size {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            background: #102748;
+            color: #ffffff;
+            padding: 9px 12px;
+            border-radius: 6px;
+            font-size: 15px;
+            font-weight: 800;
+            letter-spacing: 0.4px;
+        }
+
+        .property-map-preview {
+            min-width: 0;
+            min-height: 205px;
+            border-radius: 9px;
+            overflow: hidden;
+            background: #edf2f7;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 10px;
+            gap: 8px;
+            border: 1px solid #e0e5ed;
+        }
+
+        .property-map-preview iframe {
+            width: 100%;
+            height: 105px;
+            border: 0;
+            border-radius: 6px;
+        }
+
+        .property-map-preview img {
+            width: 100%;
+            height: 115px;
+            object-fit: contain;
+            background: #ffffff;
+            border-radius: 6px;
+        }
+
+        .map-pin-icon {
+            font-size: 27px;
+            line-height: 1;
+            color: #1766b1;
+        }
+
+        .property-map-preview strong {
+            font-size: 14px;
+            line-height: 1.3;
+            color: #142b4b;
+        }
+
+        .property-map-preview span {
+            font-size: 11px;
+            line-height: 1.4;
+            color: #526176;
+        }
+
+        .property-map-link {
+            display: inline-block;
+            background: #102748;
+            color: #ffffff !important;
+            padding: 7px 11px;
+            border-radius: 6px;
+            font-size: 12px;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .property-card .property-details h3 {
+            margin: 12px 0 7px;
+            font-size: 21px;
+            line-height: 1.3;
+            color: #14294a;
+        }
+
+        .property-card .property-details .property-location {
+            font-size: 14px;
+            line-height: 1.5;
+            color: #526176;
+            margin: 5px 0 12px;
+        }
+
+        .property-price {
+            display: inline-block;
+            background: #102748;
+            color: #f4c04e !important;
+            padding: 10px 15px;
+            border-radius: 7px;
+            font-size: 23px !important;
+            margin: 4px 0 12px !important;
+        }
+
+        .property-card .property-details ul {
+            padding-left: 20px;
+            margin: 8px 0 15px;
+        }
+
+        .property-card .property-details li {
+            font-size: 13px;
+            line-height: 1.7;
+            color: #34445a;
+        }
+
+        .property-card .property-details .gold-btn,
+        .property-card .property-details .property-btn {
+            display: inline-block;
+            margin: 5px 4px 0 0;
+            text-align: center;
+            text-decoration: none;
+            font-size: 13px;
+        }
+
         .property-gallery {
             display: grid;
             grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 10px;
-            margin: 15px 0;
+            margin: 12px 0;
         }
 
         .property-gallery img {
             width: 100%;
-            height: 160px;
+            height: 125px;
             object-fit: cover;
-            border-radius: 8px;
+            border-radius: 7px;
             display: block;
         }
 
-        .smartcity-gallery img {
-            height: 145px;
+        .gallery-heading {
+            margin-top: 15px;
+            margin-bottom: 7px;
+            font-size: 15px;
+            color: #243c5b;
         }
 
-        .gallery-heading {
-            margin-top: 18px;
-            margin-bottom: 8px;
-            font-size: 17px;
+        @media (max-width: 850px) {
+            .property-listings {
+                grid-template-columns: 1fr;
+                max-width: 620px;
+                margin: 0 auto;
+            }
         }
 
         @media (max-width: 500px) {
+            .property-visual-row {
+                grid-template-columns: minmax(0, 1.5fr) minmax(105px, 0.8fr);
+                gap: 7px;
+                padding: 9px 9px 0;
+            }
+
+            .property-main-image {
+                height: 155px;
+            }
+
+            .property-map-preview {
+                min-height: 155px;
+                padding: 6px;
+                gap: 5px;
+            }
+
+            .property-map-preview iframe {
+                height: 78px;
+            }
+
+            .property-map-preview img {
+                height: 80px;
+            }
+
+            .property-map-preview strong {
+                font-size: 11px;
+            }
+
+            .property-map-preview span {
+                font-size: 9px;
+            }
+
+            .property-map-link {
+                padding: 5px 7px;
+                font-size: 10px;
+            }
+
+            .property-status {
+                top: 8px;
+                left: 8px;
+                padding: 6px 8px;
+                font-size: 10px;
+            }
+
+            .property-size {
+                top: 8px;
+                right: 8px;
+                padding: 7px 8px;
+                font-size: 11px;
+            }
+
+            .property-card .property-details {
+                padding: 13px !important;
+            }
+
+            .property-card .property-details h3 {
+                font-size: 18px;
+            }
+
+            .property-price {
+                font-size: 19px !important;
+            }
+
             .property-gallery img {
-                height: 125px;
+                height: 110px;
             }
         }
     </style>
@@ -193,9 +435,38 @@
         <!-- JAMAL TOWN PLOT -->
         <div class="property-card">
 
-            <div class="property-image jamal-image">
-                <span class="property-status">FOR SALE</span>
-                <span class="property-size">7 MARLA</span>
+            <div class="property-visual-row">
+
+                <div class="property-main-image">
+                    <img src="images/jamal-town-1.webp"
+                         alt="7 Marla residential plot in Jamal Town">
+
+                    <span class="property-status">FOR SALE</span>
+                    <span class="property-size">7 MARLA</span>
+                </div>
+
+                <div class="property-map-preview">
+
+                    <div class="map-pin-icon">📍</div>
+
+                    <strong>Jamal Town</strong>
+
+                    <span>Near Kot Abdul Malik</span>
+
+                    <iframe
+                        src="https://www.google.com/maps?q=31.637008,74.229658&output=embed"
+                        loading="lazy"
+                        title="Jamal Town plot location map">
+                    </iframe>
+
+                    <a class="property-map-link"
+                       href="https://maps.app.goo.gl/XsjT2hcVUAPSycWp7"
+                       target="_blank" rel="noopener noreferrer">
+                        View Map ↗
+                    </a>
+
+                </div>
+
             </div>
 
             <div class="property-details">
@@ -216,16 +487,16 @@
                     <li>Transfer in Owner's Name</li>
                 </ul>
 
-                <h4 class="gallery-heading">Plot Pictures</h4>
+                <h4 class="gallery-heading">Actual Plot Pictures</h4>
 
                 <div class="property-gallery">
 
                     <img src="images/jamal-town-1.webp"
-                         alt="7 Marla residential plot in Jamal Town"
+                         alt="Jamal Town residential plot picture"
                          loading="lazy">
 
                     <img src="images/jamal-town-2.webp"
-                         alt="Jamal Town plot view"
+                         alt="Jamal Town plot second view"
                          loading="lazy">
 
                 </div>
@@ -241,17 +512,44 @@
                 </a>
 
             </div>
+
         </div>
 
 
         <!-- LAHORE SMART CITY FILE -->
         <div class="property-card">
 
-            <div class="property-image smartcity-image">
-                <span class="property-status">FOR SALE</span>
-                <span class="property-size">3.5 MARLA</span>
-            </div>
+            <div class="property-visual-row">
 
+                <div class="property-main-image">
+
+                    <img src="images/development-smartcity-hrl-2865.webp"
+                         alt="Lahore Smart City community park">
+
+                    <span class="property-status">FOR SALE</span>
+                    <span class="property-size">3.5 MARLA</span>
+
+                </div>
+
+  <div class="property-map-preview">
+
+    <div class="map-pin-icon">📍</div>
+
+    <strong>Harmony Park</strong>
+
+    <span>General Map</span>
+
+    <img src="./images/qvyHDEvlobMI0WnIIq2mx6AMo7QPrdbGLRBvbrHrRltTxFdYHhYbOtTJOzxzX--HMT7u7VRZpyXPKPHCp5ibnMSsQW2b9pLqHBvNTCLzPLBme4Yi88XDh2rEusteRkii3FgTvMCI8RDCGHg1OggThTD5wgJ4NMZRK32jJ6lG0TVBY5WkGATJniGRygjEveJw.jfif"
+         alt="Lahore Smart City General Map"
+         loading="lazy">
+
+    <a class="property-map-link"
+       href="https://www.google.com/maps/search/?api=1&query=Lahore+Smart+City"
+       target="_blank" rel="noopener noreferrer">
+        View Map ↗
+    </a>
+
+</div>
             <div class="property-details">
 
                 <h3>3.5 Marla Installment Plot File</h3>
@@ -272,7 +570,7 @@
 
                 <h4 class="gallery-heading">Lahore Smart City Facilities</h4>
 
-                <div class="property-gallery smartcity-gallery">
+                <div class="property-gallery">
 
                     <img src="images/development-smartcity-hrl-2865.webp"
                          alt="Lahore Smart City community park"
@@ -287,7 +585,7 @@
                          loading="lazy">
 
                     <img src="images/222026437-400x300.jpeg"
-                         alt="Lahore Smart City main boulevard roundabout"
+                         alt="Lahore Smart City roundabout"
                          loading="lazy">
 
                 </div>
@@ -298,6 +596,7 @@
                 </a>
 
             </div>
+
         </div>
 
     </div>
