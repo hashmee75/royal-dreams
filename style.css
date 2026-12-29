@@ -1145,3 +1145,34 @@ footer .logo-area {
         font-size: 32px;
     }
 }
+
+/* FOOTER SOCIAL MEDIA LINKS */
+
+.footer-social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 22px auto;
+    padding: 0 15px;
+}
+
+.footer-social-links a {
+    color: #d6b36a;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.footer-social-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .footer-social-links {
+        gap: 12px;
+    }
+}
